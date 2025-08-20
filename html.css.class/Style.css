@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF‑8">
+  <meta name="viewport" content="width=device‑width, initial‑scale=1.0">
+  <title>Gym Website</title>
+  <style>
+    /* Base Styles */
+    body { margin: 0; font-family: Arial, sans-serif; line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+    .container { padding: 0 20px; max-width: 1200px; margin: 0 auto; }
+
+    /* Header */
+    header { background: #333; color: #fff; padding: 20px 0; position: sticky; top: 0; }
+    header .nav { display: flex; justify-content: space-between; align-items: center; }
+    header .nav a { margin: 0 15px; color: #fff; font-weight: bold; }
+
+    /* Hero Section */
+    .hero {
+      background: url('https://via.placeholder.com/1600x600') center/cover no-repeat;
+      color: #fff; height: 60vh; display: flex;
+      flex-direction: column; justify-content: center; align-items: center;
+      text-align: center;
+    }
+    .hero h1 { font-size: 3rem; margin: 0; }
+    .hero p { font-size: 1.2rem; margin-bottom: 20px; }
+    .hero .btn { background: #e63946; padding: 10px 20px; border: none; color: #fff; font-size: 1rem; cursor: pointer; }
+
+    /* Features Section */
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px,1fr)); gap: 20px; padding: 40px 0; }
+    .feature { background: #f1f1f1; padding: 20px; border-radius: 8px; text-align: center; }
+    .feature h3 { margin-top: 0; }
+    .feature p { font-size: 0.9rem; }
+
+    /* Schedule Section */
+    .schedule { padding: 40px 0; }
+    .schedule h2 { text-align: center; margin-bottom: 20px; }
+    .schedule-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px,1fr)); gap: 10px; text-align: center;}
+    .schedule-item { background: #333; color: #fff; padding: 10px; border-radius: 4px; }
+
+    /* Footer */
+    footer { background: #222; color: #ccc; padding: 20px 0; text-align: center; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="logo"><a href="#">My Gym</a></div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Classes</a>
+      <a href="#">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>Get Fit, Stay Strong</h1>
+  <p>Your fitness journey starts here.</p>
+  <button class="btn">Join Today</button>
+</section>
+
+<section class="container features">
+  <div class="feature">
+    <h3>State-of-the-Art Equipment</h3>
+    <p>Latest machines and gear for all workout types.</p>
+  </div>
+  <div class="feature">
+    <h3>Expert Trainers</h3>
+    <p>Certified professionals to guide your fitness journey.</p>
+  </div>
+  <div class="feature">
+    <h3>Flexible Scheduling</h3>
+    <p>Morning, evening, or weekend—find a time that works for you.</p>
+  </div>
+</section>
+
+<section class="container schedule">
+  <h2>Weekly Class Schedule</h2>
+  <div class="schedule-grid">
+    <div class="schedule-item"><strong>Mon</strong><br>6 AM – 10 PM</div>
+    <div class="schedule-item"><strong>Tue</strong><br>6 AM – 10 PM</div>
+    <div class="schedule-item"><strong>Wed</strong><br>6 AM – 10 PM</div>
+    <div class="schedule-item"><strong>Thu</strong><br>6 AM – 10 PM</div>
+    <div class="schedule-item"><strong>Fri</strong><br>6 AM – 10 PM</div>
+    <div class="schedule-item"><strong>Sat</strong><br>8 AM – 8 PM</div>
+    <div class="schedule-item"><strong>Sun</strong><br>8 AM – 6 PM</div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    &copy; 2025 My Gym. All rights reserved.
+  </div>
+</footer>
+
+</body>
+</html>
